@@ -19,7 +19,7 @@ ollama pull qwen2.5:7b
 
 ## 3) Configure `.env`
 
-`.env.example`를 참고해서 설정하세요.
+`.env`를 참고해서 설정하세요.
 
 핵심 값:
 - `SMTP_USER`, `SMTP_PASSWORD`, `MAIL_TO`
