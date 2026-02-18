@@ -6,3 +6,5 @@ __pycache__/
 *.py[cod]
 venv/
 .venv/
+
+BLOG_POST_RPA_DAILY_QUOTE.md
